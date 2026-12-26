@@ -1,0 +1,50 @@
+up the docker
+first terminal:
+docker compose up -d
+python -m scripts.test_subscriber
+second terminal:
+python -m scripts.test_publisher
+third terminal:
+docker exec -it smart_bms_db psql -U postgres -d smart_bms
+fourth terminal:
+python -m uvicorn api.main:app --reload
+browser:
+http://127.0.0.1:8000/rooms
+http://127.0.0.1:8000/sensors
+http://127.0.0.1:8000/docs
+http://127.0.0.1:8000/health
+
+how it works:
+simulator/
+│
+│ تولید داده سنسورها
+
+mqtt/publisher.py
+│
+│ Publish
+
+Mosquitto Broker
+│
+│ توزیع پیام
+
+ingestion/subscriber.py
+│
+├── parser.py
+├── validator.py
+└── database_writer.py
+│
+
+TimescaleDB
+(database/)
+│
+
+crud.py
+│
+
+FastAPI
+(api/)
+│
+
+Swagger (/docs)
+
+Dashboard (coming soon...)

@@ -1,0 +1,3 @@
+2026-07-03 15:59:46,525 | INFO | SmartBMS | Application Started
+2026-07-03 15:59:46,525 | WARNING | SmartBMS | This is a warning.
+2026-07-03 15:59:46,525 | ERROR | SmartBMS | Example Error

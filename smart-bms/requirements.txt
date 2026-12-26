@@ -1,0 +1,23 @@
+
+
+# MQTT + شبیه‌سازی (فاز ۲)
+paho-mqtt
+pandas
+numpy
+faker
+
+# Backend / API (فاز ۳)
+fastapi
+uvicorn[standard]
+psycopg2-binary
+sqlalchemy
+python-dotenv
+
+# یادگیری ماشین (فاز ۴)
+scikit-learn
+statsmodels
+prophet          # نصب ممکنه به cmdstan نیاز داشته باشه؛ در صورت مشکل با statsmodels جایگزین کن
+
+# داشبورد (فاز ۵)
+streamlit
+plotly
